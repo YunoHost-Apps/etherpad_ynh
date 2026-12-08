@@ -7,7 +7,7 @@ name = "Etherpad"
 description.en = "Collaborative editing in real-time"
 description.fr = "Édition collaborative en temps réel"
 
-version = "3.3.22~ynh1"
+version = "3.3.24~ynh1"
 
 maintainers = ["eric_G"]
 
@@ -54,8 +54,8 @@ ram.runtime = "50M"
 
 [resources]
     [resources.sources.main]
-    url = "https://github.com/ether/etherpad-lite/archive/refs/tags/3.3.22.tar.gz"
-    sha256 = "3c1232484a3bc04170c1ea8ccfc5d3ad8903935f7bff1675c12dbe0bf467497e"
+    url = "https://github.com/ether/etherpad-lite/archive/refs/tags/3.3.24.tar.gz"
+    sha256 = "5df3d60d68980ea3d26c662efd77eb8b9621aa278f5dc87cfd45423d73514645"
     autoupdate.strategy = "latest_github_tag"
 
     [resources.system_user]
