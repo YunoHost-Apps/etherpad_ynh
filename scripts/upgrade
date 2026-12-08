@@ -4,6 +4,7 @@
 # IMPORT GENERIC HELPERS
 #=================================================
 
+source _common.sh
 source /usr/share/yunohost/helpers
 
 #=================================================
@@ -43,7 +44,7 @@ ynh_setup_source --dest_dir="$install_dir" --full_replace --keep="settings.json 
 #=================================================
 ynh_script_progression "Installing dependencies..."
 
-ynh_hide_warnings corepack enable && corepack prepare pnpm@latest --activate
+ynh_hide_warnings corepack enable && corepack prepare pnpm@${pnpm_version} --activate
 
 #=================================================
 # REAPPLY SYSTEM CONFIGURATION
