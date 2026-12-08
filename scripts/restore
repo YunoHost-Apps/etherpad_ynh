@@ -4,6 +4,7 @@
 # IMPORT GENERIC HELPERS
 #=================================================
 
+source ../settings/scripts/_common.sh
 source /usr/share/yunohost/helpers
 
 #=================================================
@@ -25,7 +26,7 @@ ynh_restore "$data_dir"
 #=================================================
 ynh_script_progression "Reinstalling dependencies..."
 
-ynh_hide_warnings corepack enable && corepack prepare pnpm@latest --activate
+ynh_hide_warnings corepack enable && corepack prepare pnpm@${pnpm_version} --activate
 
 #=================================================
 # RESTORE SYSTEM CONFIGURATION
